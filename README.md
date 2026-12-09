@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>🎓 CertifyChain</h1>
+  <h1> CertifyChain</h1>
   <p><strong>Blockchain-Based Student Result Verification System</strong></p>
   
   <p>
@@ -12,13 +12,13 @@
 
 ---
 
-## 📌 Overview
+##  Overview
 
 **CertifyChain** is a full-stack decentralized web application designed to issue and cryptographically verify student report cards. The system hashes the student's report card data (registration number, subjects, and alphabetically sorted marks) and immutably registers the hash on the Ethereum blockchain.
 
 When verification is needed (by recruiters, registrars, etc.), the provided `.docx` report card can be uploaded to the portal. The system extracts the grades, recalculates the cryptographic hash, and verifies it against the blockchain record. Any tampering or alteration of data instantly triggers a **Data Tampered** warning, displaying the exact discrepancies.
 
-## 🛠️ Technical Stack
+##  Technical Stack
 
 - **Smart Contracts:** Solidity (`^0.8.24`), deployed and tested via **Hardhat**.
 - **Local Blockchain:** **Ganache** (Port 7545, Chain ID 1337).
@@ -28,7 +28,7 @@ When verification is needed (by recruiters, registrars, etc.), the provided `.do
   - `docx`: For generating downloadable Word files.
   - `mammoth`: For parsing and extracting data from Word files during verification.
 
-## 📂 Project Structure
+##  Project Structure
 
 ```text
 StudentResult/
@@ -90,7 +90,7 @@ npm run dev
 ```
 Navigate to `http://localhost:5173/` to view the application.
 
-## ✅ Verification & Testing
+##  Verification & Testing
 
 To run the smart contract unit tests:
 ```bash
