@@ -44,7 +44,7 @@ StudentResult/
 │   │   └── contracts/  # Deployed contract ABI & address
 ```
 
-## 🚀 Installation & Setup
+## Installation & Setup
 
 ### 1. Clone & Install Dependencies
 Install the root (smart contract) dependencies:
